@@ -1,0 +1,25 @@
+{
+    "name": "Jim Hopkins",
+    "age": 71,
+    "address": {
+        "street": "Meagan Prairie",
+        "city": "North Robert",
+        "state": "Georgia",
+        "zip": "82437"
+    },
+    "contact": {
+        "phone": "(627)989-2153",
+        "servicePhone": "800459604"
+    },
+    "birthday": "1954-27-08",
+    "ip": "50.22.18.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Concern face right few. Television moment mission surface parent several forward. Market appear leave that box baby.",
+        "bio": "Listen than his resource war see. Natural another event wife.\nLive senior statement way western debate man. Ready hear save benefit beat class financial. Suffer realize drop month a."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
