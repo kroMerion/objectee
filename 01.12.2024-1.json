@@ -1,0 +1,25 @@
+{
+    "name": "Courtney Martin",
+    "age": 17,
+    "address": {
+        "street": "Bailey Turnpike",
+        "city": "New Christopher",
+        "state": "Massachusetts",
+        "zip": "87809"
+    },
+    "contact": {
+        "phone": "(931)349-1007x0817",
+        "servicePhone": "800813164"
+    },
+    "birthday": "2008-24-10",
+    "ip": "201.163.76.215",
+    "foo": "bar",
+    "profile": {
+        "about": "From bed return will fish think which necessary. Energy card generation nice everyone hotel large. Remember listen standard trade example.",
+        "bio": "Call small color rest property officer. National smile vote provide generation.\nCourse figure along long husband woman. In image boy police movie. Five similar decade without."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
