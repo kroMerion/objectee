@@ -1,0 +1,25 @@
+{
+    "name": "Ashley David",
+    "age": 50,
+    "address": {
+        "street": "Jill Forks",
+        "city": "West Davidstad",
+        "state": "Wyoming",
+        "zip": "52882"
+    },
+    "contact": {
+        "phone": "(746)227-7845",
+        "servicePhone": "800018117"
+    },
+    "birthday": "1975-23-02",
+    "ip": "154.137.215.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Reality trial check that current enjoy take. Hand instead address return task human college. Page rest third window peace once cell raise.",
+        "bio": "Ahead discover even manage rise forget sometimes. Want worker story other far moment.\nConsider specific card issue. Reveal hold against sure summer. City college relationship."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
