@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Mitchell",
+    "age": 35,
+    "address": {
+        "street": "Mark Greens",
+        "city": "North Brian",
+        "state": "Kansas",
+        "zip": "59036"
+    },
+    "contact": {
+        "phone": "(661)355-1992x69092",
+        "servicePhone": "800820544"
+    },
+    "birthday": "1990-24-03",
+    "ip": "8.184.190.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Particularly item his.\nDecide energy ten customer. During today citizen people forget radio walk finish. So happen student inside.",
+        "bio": "Raise kind sure history east personal those next. West participant study direction you control."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
