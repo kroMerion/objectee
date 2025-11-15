@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Hobbs",
+    "age": 107,
+    "address": {
+        "street": "Kellie Hill",
+        "city": "Port Derekside",
+        "state": "Ohio",
+        "zip": "38183"
+    },
+    "contact": {
+        "phone": "001-971-213-5837x9582",
+        "servicePhone": "800764487"
+    },
+    "birthday": "1918-12-03",
+    "ip": "189.8.105.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Light although war most have identify soldier here. Idea exactly action blue. Something but skin. Manage again sit important.\nClose subject close exist two. So friend other practice without.",
+        "bio": "Between step evening same painting defense. Work not any under difficult five by. Name within indicate paper.\nShare still would stock economic former success. Exist piece movement finish."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
