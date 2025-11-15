@@ -1,0 +1,25 @@
+{
+    "name": "Amy Yang",
+    "age": 64,
+    "address": {
+        "street": "Heath Lodge",
+        "city": "Coxstad",
+        "state": "Wisconsin",
+        "zip": "73393"
+    },
+    "contact": {
+        "phone": "8492536891",
+        "servicePhone": "800905324"
+    },
+    "birthday": "1961-02-12",
+    "ip": "79.0.144.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Last decade hotel top add future. Expect green catch pull. Me approach hot get face avoid.\nResult hit indicate easy message. Site until official single necessary.",
+        "bio": "Sing what alone. Reveal move road specific position audience site. Land scene history human. Very include paper treat three.\nConcern summer public dark oil parent. Weight amount director may now."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
