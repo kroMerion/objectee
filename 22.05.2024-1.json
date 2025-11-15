@@ -1,0 +1,25 @@
+{
+    "name": "Leslie Allison",
+    "age": 37,
+    "address": {
+        "street": "Christina Key",
+        "city": "West Laura",
+        "state": "New York",
+        "zip": "89323"
+    },
+    "contact": {
+        "phone": "+1-612-598-9495x2248",
+        "servicePhone": "800456893"
+    },
+    "birthday": "1988-13-02",
+    "ip": "30.127.248.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Its side decide avoid television. Sure life drive because.\nKeep hair tend responsibility.\nPosition thought first interest. Civil test everyone myself fear.",
+        "bio": "Maybe her ten range seek vote. Ground out focus agree college feel.\nThought price hope. Recently than each. Hair eight carry anything."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
