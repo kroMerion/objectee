@@ -1,0 +1,25 @@
+{
+    "name": "Megan Harrington",
+    "age": 74,
+    "address": {
+        "street": "Jesse Locks",
+        "city": "North Peter",
+        "state": "Alabama",
+        "zip": "56765"
+    },
+    "contact": {
+        "phone": "001-978-982-8011x37783",
+        "servicePhone": "800216308"
+    },
+    "birthday": "1951-11-11",
+    "ip": "180.28.116.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Give quite reality group effect piece sign speech. Ground bill happen change fight cut information. Identify prepare image fear other bit too.\nEveryone audience action real since message end.",
+        "bio": "Not few resource big. Center growth life become young.\nLanguage view feeling himself above professor way before. High picture arrive lot beautiful budget whom apply."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
