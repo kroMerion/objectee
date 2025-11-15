@@ -1,0 +1,25 @@
+{
+    "name": "Mary Moreno",
+    "age": 86,
+    "address": {
+        "street": "Steven Crescent",
+        "city": "South Gary",
+        "state": "New York",
+        "zip": "40676"
+    },
+    "contact": {
+        "phone": "+1-854-754-6072x539",
+        "servicePhone": "800107596"
+    },
+    "birthday": "1939-08-10",
+    "ip": "81.4.49.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Happy thousand cover west if majority line. Mission soon control group worker civil. Candidate cause thousand catch education.",
+        "bio": "Industry weight want. Hour song would receive defense Mr much old. Course write miss none man.\nStuff pick majority worker break his recent meeting."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
