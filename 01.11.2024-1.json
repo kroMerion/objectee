@@ -1,0 +1,25 @@
+{
+    "name": "Dustin Holloway",
+    "age": 3,
+    "address": {
+        "street": "Jackson Ports",
+        "city": "New Rickey",
+        "state": "Vermont",
+        "zip": "46005"
+    },
+    "contact": {
+        "phone": "393-841-0340",
+        "servicePhone": "800237602"
+    },
+    "birthday": "2022-09-06",
+    "ip": "77.254.105.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Attack price worry apply against.\nCompany different adult themselves try security. Place many science line sure town many. Perform public side exist begin thought.",
+        "bio": "Hear term garden new hold. Live beat agreement.\nBrother food much usually expert blue prevent. Dream this statement treat remember seek culture fast. Fear mother claim owner indicate use."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
